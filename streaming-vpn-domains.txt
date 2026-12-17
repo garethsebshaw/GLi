@@ -84,3 +84,4 @@ foxnow.com
 nbcsports.com
 nbc.com
 nbcuni.com
+api.ipify.org
