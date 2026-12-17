@@ -63,6 +63,7 @@ watch.spectrum.com
 tubitv.com
 tubi.video
 tubi.tv
+fubo.tv
 pluto.tv
 plutotv.net
 therokuchannel.roku.com
