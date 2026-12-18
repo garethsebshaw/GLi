@@ -97,3 +97,5 @@ atv-ps-fe.amazon.com
 atv-ps-eu.amazon.co.uk
 atv-ps-fe.amazon.co.jp
 video.a2z.com
+192.168.8.1
+10.1.0.1
